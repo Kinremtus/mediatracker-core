@@ -1,0 +1,11 @@
+[package]
+name = "mediatracker-api-types"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Wire types for the MediaTracker /api/v1 JSON contract"
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] }
+serde = { version = "1", features = ["derive"] }
+uuid = { version = "1", features = ["serde"] }

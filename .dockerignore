@@ -1,0 +1,13 @@
+.git
+.github
+target
+.vscode
+.idea
+*.md
+.env
+.env.*
+!.env.example
+opencode.json
+AGENTS.md
+.harness-memory/
+thoughts/

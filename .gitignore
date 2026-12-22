@@ -1,0 +1,24 @@
+.env
+.env.*
+!/.env.example
+__pycache__/
+*.pyc
+
+# Build output
+/target
+
+# Local database data and dumps
+postgres_data/
+*.dump
+*.dump.age
+
+# Local tooling
+.opencode/
+AGENTS.md
+opencode.json
+.harness-memory/
+thoughts/
+
+# SPA bundle is staged locally and never committed
+/spa/*
+!/spa/.gitkeep
